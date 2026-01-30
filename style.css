@@ -1,0 +1,63 @@
+/* Styling the Header */
+.header-section {
+    display: flex;             /* The Magic Line */
+    justify-content: space-between; /* Pushes items to opposite ends */
+    align-items: center;       /* Centers items vertically */
+    padding: 10px 10%;
+    background-color: #772d62;
+    color: rgb(255, 255, 255);
+}
+
+nav { 
+  display: flex; 
+  align-items: center; 
+} 
+ 
+nav a { 
+  color: rgb(0, 0, 0); 
+  text-decoration: none; 
+  margin: 0 15px; 
+  padding: 5px 10px; 
+  border-radius: 5px; 
+transition: background-color 0.3s; 
+} 
+nav a:hover { 
+background-color: #b9f9d4; 
+} 
+nav a.active { 
+background-color: #b2b2b2; 
+} 
+
+/* Styling the Main Content */
+.main-content {
+    background-color: #d8c3c3;
+    padding: 40px;      /* Space inside */
+    margin: 20px auto;  /* Space outside; 'auto' centers the box */
+    width: 80%;         /* Make the box narrower than the screen */
+    border-radius: 10px;
+}
+
+/* Styling the Footer */
+.footer-section {
+    background-color: #3c3c3b;
+    color: #fffefe;
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* Contact Button */
+.cta-button {
+    background-color: #fa0418;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s; /* Makes the change smooth, not instant */
+}
+
+.cta-button:hover {
+    background-color: #6f0616;
+    transform: translateY(-3px); /* Lifts the button up slightly */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
